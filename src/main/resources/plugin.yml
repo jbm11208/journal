@@ -1,11 +1,11 @@
-name: MessyJournal
+name: TalkTown
 description: $description
-prefix: Meßy's Journal
+prefix: Talk of the Town
 version: '${version}'
 
-main: dev.messyprincy.messyJournal.MessyJournal
+main: dev.jbm11208.talkTown.TalkTown
 api-version: '26.3'
 load: POSTWORLD
 depend: [Parties]
 
-authors: [ MessyPrincy ]
+authors: [ jbm11208 ]

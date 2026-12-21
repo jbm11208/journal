@@ -1,1 +1,1 @@
-rootProject.name = "MessyJournal"
+rootProject.name = "TalkTown"
